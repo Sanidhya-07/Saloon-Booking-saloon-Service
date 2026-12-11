@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9e2f2d93-c27d-41ec-b810-02e654df12eb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Sanidhya-07"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Sanidhya-07/Saloon-Booking-saloon-Service.git",
+    "accountId": "4920663c-d87c-4048-9ed8-95aefb7c20b0"
+  }
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000001193746633" />
+      <entry key="S2" value="1.018587802097034" />
+      <entry key="S5" value="1.2030912515633165" />
+      <entry key="S10" value="1.4506564673488183" />
+      <entry key="S30" value="1.7666834134297331" />
+      <entry key="S60" value="1.8788566255988086" />
+      <entry key="M2" value="2.1444518387306255" />
+      <entry key="M5" value="5.770129157857893" />
+      <entry key="M10" value="15.561967410808505" />
+      <entry key="M15" value="25.488781276411327" />
+      <entry key="M30" value="48.07949580018115" />
+      <entry key="H1" value="71.5378606389849" />
+      <entry key="H2" value="89.89444565036585" />
+      <entry key="H4" value="101.73664642918612" />
+      <entry key="D1" value="113.42776967040794" />
+      <entry key="W1" value="115.62735771684281" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.117717030943198E-21" />
+      <entry key="MS500" value="7.92076884118231E-5" />
+      <entry key="S2" value="0.09439619816992248" />
+      <entry key="S5" value="0.41852600011438595" />
+      <entry key="S10" value="0.9045241825184636" />
+      <entry key="S30" value="2.2927899859795073" />
+      <entry key="S60" value="3.251750984026891" />
+      <entry key="M2" value="4.200665284134181" />
+      <entry key="M5" value="7.370294442337673" />
+      <entry key="M10" value="15.261425802383842" />
+      <entry key="M15" value="23.413304028994375" />
+      <entry key="M30" value="41.41563368281958" />
+      <entry key="H1" value="59.18001491098622" />
+      <entry key="H2" value="72.55825610951834" />
+      <entry key="H4" value="80.99787159111783" />
+      <entry key="D1" value="89.2080981160862" />
+      <entry key="W1" value="90.74070952556421" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3977798347065105E-12" />
+      <entry key="MS500" value="0.004289779620476717" />
+      <entry key="S2" value="0.3318087943107702" />
+      <entry key="S5" value="1.0095507316755454" />
+      <entry key="S10" value="1.828374188731144" />
+      <entry key="S30" value="3.7299118144878904" />
+      <entry key="S60" value="4.920639364281255" />
+      <entry key="M2" value="6.219494770097034" />
+      <entry key="M5" value="13.060023880808785" />
+      <entry key="M10" value="30.74487026849403" />
+      <entry key="M15" value="48.82298310777631" />
+      <entry key="M30" value="89.42516401863975" />
+      <entry key="H1" value="130.66751460689918" />
+      <entry key="H2" value="162.4216843036" />
+      <entry key="H4" value="182.7171671301672" />
+      <entry key="D1" value="202.63267771992545" />
+      <entry key="W1" value="206.36760357555082" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="3NKRKx6qAkcjFTpevOq3Byk3XZ0" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.CategoryServiceApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.13037.15" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.13037.15" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9e2f2d93-c27d-41ec-b810-02e654df12eb" name="Changes" comment="" />
+      <created>1796993713028</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796993713028</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
